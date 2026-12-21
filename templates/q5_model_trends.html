@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Q5: Flat Model Trends</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Q5: Which flat models are more common and how have their trends changed over time?</h1>
+  <p>This chart shows the <b>number of resale transactions</b> per year for the top 6 most common flat models.</p>
+
+  <div style="max-width: 1000px;">
+    <canvas id="chart"></canvas>
+  </div>
+
+  <!-- Table showcasing all the data -->
+  <h3>Data Table</h3>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Flat Model</th>
+      <th>Year</th>
+      <th>Number of Resales</th>
+    </tr>
+    {{#data}}
+    <tr>
+      <td>{{flat_model}}</td>
+      <td>{{resale_year}}</td>
+      <td>{{num_resales}}</td>
+    </tr>
+    {{/data}}
+  </table>
+
+  <p><a href="/">Back</a></p>
+
+  <script type="application/json" id="chart-data">
+    {{{chartData}}}
+  </script>
+
+  <!-- JS files to see the data visualisation -->
+  <script src="/data-vis/chart-utils.js"></script>
+  <script src="/data-vis/q5.js"></script>
+
+</body>
+</html>

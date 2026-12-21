@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Q4: Lease Age vs Price</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Q4: How does remaining lease affect resale price?</h1>
+  <p>
+    Remaining lease is approximated using flat age:
+    <b>resale_year: lease_commence_year</b>.
+    The chart shows average resale price across lease-age bands for the top 4 flat types.
+  </p>
+
+  <div style="max-width: 1100px;">
+    <canvas id="chart"></canvas>
+  </div>
+
+  <!-- Table showcasing all the data -->
+  <h3>Data Table</h3>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Flat Type</th>
+      <th>Age Band (years old)</th>
+      <th>Average Resale Price ($)</th>
+      <th>Number of Resales</th>
+    </tr>
+    {{#data}}
+    <tr>
+      <td>{{flat_type}}</td>
+      <td>{{age_band}}</td>
+      <td>{{avg_resale_price}}</td>
+      <td>{{num_resales}}</td>
+    </tr>
+    {{/data}}
+  </table>
+
+  <p><a href="/">Back</a></p>
+
+  <script type="application/json" id="chart-data">
+    {{{chartData}}}
+  </script>
+
+  <!-- JS files to see the data visualisation -->
+  <script src="/data-vis/chart-utils.js"></script>
+  <script src="/data-vis/q4.js"></script>
+</body>
+</html>
