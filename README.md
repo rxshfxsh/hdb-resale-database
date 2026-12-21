@@ -6,6 +6,8 @@ How have Singapore's public housing resale prices changed, and how much does the
 
 In the included CSV, the average sale price rose from **S$427,507** in January 2017 to **S$658,471** in November 2025. Those months include different mixes of flats. Start with the flat type chart to compare annual averages within each category.
 
+[Read the full project report (PDF)](docs/report.pdf) · [View the analysis screenshots](#analysis-screenshots)
+
 ## Explore the five questions
 
 | View | What the SQL query measures |
@@ -17,6 +19,28 @@ In the included CSV, the average sale price rose from **S$427,507** in January 2
 | [Flat models](http://localhost:3000/q5-model-trends) | Annual transaction counts for the six most frequently sold models |
 
 The snapshot ends in November, so December has one fewer year of observations. Compare 2025 sales volumes with that in mind.
+
+## Analysis screenshots
+
+### 1. Average resale price by flat type and year
+
+![Average resale price by flat type and year](docs/screenshots/flat-types.png)
+
+### 2. Towns with the highest average resale prices
+
+![Towns with the highest average resale prices](docs/screenshots/towns.png)
+
+### 3. Average resale price by calendar month
+
+![Average resale price by calendar month](docs/screenshots/months.png)
+
+### 4. Average resale price by lease age and flat type
+
+![Average resale price by lease age and flat type](docs/screenshots/lease-age.png)
+
+### 5. Annual sales by flat model
+
+![Annual sales by flat model](docs/screenshots/models.png)
 
 ## Run locally
 
